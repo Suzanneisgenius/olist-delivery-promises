@@ -61,6 +61,7 @@ Run the checks (no raw data needed); rerunning the whole study from the raw Kagg
 
 ```bash
 pip install -r requirements-e1-tested.txt
+pip install pypdf==6.20.0               # optional: lets check 10 read the PDF wording instead of skipping
 bash AGENT_REVIEW/verify_all.sh        # 11 checks: hashes, 362 tests, 26 numerical claims
 pip install notebook && cd notebooks && jupyter notebook e1_by_hand.ipynb   # optional
 ```
@@ -85,6 +86,7 @@ end-to-end rerun (`docs/REPRODUCE_E1.md`, `outputs/e1/recipeB_acceptance/`).
 - **Next research questions.** Test a new evaluation period and a cohort selected independently of Olist's estimated
   date. E2a (`docs/E2A_PROTOCOL_DRAFT.md`) and E2b (`docs/E2B_PROTOCOL_DRAFT.md`) remain unregistered, unrun drafts.
 - **Archive.** Earlier report versions: `documents/archive/`. The pipeline README for stages 1–7 (v0.6.3,
-  byte-identical to the copy listed in `release/MANIFEST.sha256`): `docs/archive/README_pipeline_v0.6.3.md`.
+  byte-identical to the copy listed in `release/MANIFEST.sha256`): `docs/archive/README_pipeline_v0.6.3.md`; its
+  links to the stage handoff notes point to files removed on 2026-10-31.
 
 Independent public-data portfolio project, unaffiliated with Olist.

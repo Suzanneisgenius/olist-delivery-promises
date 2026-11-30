@@ -93,8 +93,8 @@ than rebuilding them from raw data: C27, for example, reads the upstream sample-
 only the final cohort against the saved predictions. The remaining 3 of the 29 entries are handled separately: the
 test count (C17) by the test step, and two qualitative provenance statements (C18, C19). Some numbers in the main
 report are in no check at all, for example the mean actual delivery time of 6.2 days in July and the June–July
-coverage of 98.3–98.5% in §5. The front page now says this; `REVIEW_BRIEF.md` and `claims.json` are left as they
-were reviewed.
+coverage of 98.3–98.5% in §5. The front page now says this; `claims.json` is left as it was reviewed, and the brief
+was removed on 2026-10-31.
 
 ## Part B. Audit findings not covered by the reports
 

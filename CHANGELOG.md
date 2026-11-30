@@ -2,6 +2,16 @@
 
 Versions before 0.6.0 are described in `docs/manager_handoff.md` and `docs/REPRODUCIBILITY.md`.
 
+## Repository check and reference fixes — 2026-11-29 (no result changed)
+- References to removed or moved files: the wording-corrections note no longer lists the reviewer brief as kept;
+  `AGENT_REVIEW/PRIOR_REVIEWS.md` points to `documents/archive/v3/`; the README notes that the archived pipeline
+  README links to removed handoff notes; this changelog marks `compare_0.6.1_vs_0.6.2.json` as not retained.
+- `docs/REPRODUCE_E1.md` says what the checks recompute (the 26 `auto` claims and 43 E1 numbers), in line with
+  correction A6. `SEALED.md` says the current supplement is v6 with the authorship update.
+- `THIRD_PARTY_NOTICES.md` lists every `outputs/` folder with order-level values.
+- Page README: view names match the page tabs; `e1_policies.json` lists its stage-7 row. The page gains share-preview
+  metadata and a canonical link. README: optional `pypdf` install so check 10 can read the PDFs.
+
 ## Diagnostics page: view 03 leads with the decision — 2026-11-14 (no result changed)
 - The view-03 summary states the decision and the HGB gap against the one-day bar. Fig. 4, its tooltips and Table 2
   name the policies instead of B0, B1c, C* and D*, and Table 2 states the replacement standard.
@@ -19,7 +29,7 @@ Versions before 0.6.0 are described in `docs/manager_handoff.md` and `docs/REPRO
 - Shorter wording on the page and in both READMEs: restatements and repeated caveats removed; numbers, assumptions,
   cohort definitions and post-hoc labels kept.
 - Removed the reviewer brief and report template (`AGENT_REVIEW/REVIEW_BRIEF.md`, `REPORT_TEMPLATE.md`) and the
-  stage 2–5 handoff notes (`docs/STAGE*_HANDOFF.md`).
+  stage 2–6a handoff notes (`docs/STAGE*_HANDOFF.md`).
 
 ## Dashboard publication copy — 2026-10-28
 - Lead the dashboard, mathematical explanation and repository introduction with the research decisions and findings.
@@ -184,7 +194,7 @@ Versions before 0.6.0 are described in `docs/manager_handoff.md` and `docs/REPRO
   described as one out-of-time evaluation by design on data analysed many times, not a blind test.
 - Next-step wording: simulated false-alarm budgets are estimates with Monte Carlo error, not exact values.
 - Release evidence: `release/RELEASE.md`, `release/MANIFEST.sha256`, `release/logs/` (full run, pytest log and JUnit).
-- Results vs 0.6.1 (`release/logs/compare_0.6.1_vs_0.6.2.json`, 96 output files): 81 byte-identical, including every
+- Results vs 0.6.1 (`compare_0.6.1_vs_0.6.2.json`, not retained in `release/logs/`; 96 output files): 81 byte-identical, including every
   stage-7 result table; 15 differ only in run metadata (timestamps, lineage, evidence hashes, the re-rendered
   monitoring report text) and last-digit floating-point noise (~1e-13) in the stage-2 SQL cross-check.
 

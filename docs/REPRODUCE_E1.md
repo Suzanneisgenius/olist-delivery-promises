@@ -9,7 +9,7 @@ Two different things can be reproduced; keep them apart.
 
 | Goal | Source code to use | Result |
 |---|---|---|
-| A. Check the saved results (no raw data) | current `src/` | recomputes every reported number from saved files |
+| A. Check the saved results (no raw data) | current `src/` | checks the 26 `auto` claims and recomputes E1 metrics from saved files |
 | B. Reproduce the historical E1 run | `snapshots/src_at_e1_scoring/`, copied to the ordinary `src/` location in its own copy (fingerprint 6eac633d…af40 = `scoring_code_sha256` in the historical FREEZE.json) | a new run of the code that produced the reported results |
 | C. Validate the hardened version | current `src/`, in a SEPARATE fresh copy (never the copy switched to historical source for B) | a NEW run with its own new freeze (input content hashed inside the freeze) |
 
@@ -21,7 +21,7 @@ The current code refuses it on purpose: it is not the code that was frozen.
 pip install -r requirements-e1-tested.txt
 export PYTHONPATH="$PWD/src"
 python -m pytest -q                       # 362 tests in the r5 review package (345 in r4; 317 in the sealed v2 snapshot); E1 tests use synthetic data only
-python3 scripts/e1_verify_score.py        # every E1 number from the saved per-order files: 43 / 43
+python3 scripts/e1_verify_score.py        # 43 E1 numbers recomputed from the saved per-order files: 43 / 43
 python3 scripts/e1_verify_supplementary.py  # post-hoc V numbers and both simulation runs: 43 / 43
 ```
 

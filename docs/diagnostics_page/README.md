@@ -6,9 +6,9 @@ registered analysis, fitted model or prediction.
 
 | View | Question | Built from |
 |---|---|---|
-| Risk prioritization | With limited staff, which orders should be checked first? | `outputs/stage3/test_predictions.csv`, `outputs/stage5/fold_predictions.csv` |
-| Probability reliability | When a score says 10% risk, is the late rate really near 10%? | the same two files |
-| Delivery promises | Is a more complex model worth switching to for promised dates? | `outputs/e1/score/policy_table.csv`, `outputs/e1/posthoc_m4/`; the retained rule at Olist's level from `outputs/stage7/policy_results.csv` |
+| Who to check first | With limited staff, which orders should be checked first? | `outputs/stage3/test_predictions.csv`, `outputs/stage5/fold_predictions.csv` |
+| Are the risk scores right | When a score says 10% risk, is the late rate really near 10%? | the same two files |
+| Promised dates | Is a more complex model worth switching to for promised dates? | `outputs/e1/score/policy_table.csv`, `outputs/e1/posthoc_m4/`; the retained rule at Olist's level from `outputs/stage7/policy_results.csv` |
 | The mathematics | Why is a promise a quantile, and where does its guarantee stop? | no data file: illustrative numbers, a toy simulation, and one table copied from the mathematical note, the notebook and `e1_policies.json` |
 
 Two versions of the risk scores are shown. "Frozen" is the stage-3 model scored once on E1's evaluation orders
@@ -47,8 +47,9 @@ Standard library only, read-only with respect to the repository:
 
 It writes the seven files in `data/` and checks them against the saved metrics: for each stage-5 fold and model, the
 top-10% weekly picks (selected and late counts), Brier score, log loss and mean predicted probability; for the stage-3
-test set, the top-10% picks and the calibration bins (ten per model); and, at every share from 1% to 30%, that the
-months add up to all months; and that the stage-7 state-rule and Olist rows it uses equal E1's on the same orders. It ends with `ALL CHECKS OK` (exit 0) or `ALL CHECKS FAILED` (exit 1). It also reports
+test set, the top-10% picks and the calibration bins (ten per model); at every share from 1% to 30%, that the months
+add up to all months; and that the stage-7 state-rule and Olist rows it uses equal E1's on the same orders. It ends
+with `ALL CHECKS OK` (exit 0) or `ALL CHECKS FAILED` (exit 1). It also reports
 whether the mean predicted risk exceeds the observed late rate in every version, model and month; in the saved outputs
 it does.
 
@@ -64,7 +65,7 @@ It ends with `BUDGET CHECK OK` (exit 0).
 | `risk_budget.json` | version, model, month (or all), weekly share 1–30% |
 | `prob_monthly.json` | version, model, month: observed rate with Wilson 95% interval, mean predicted, Brier, log loss |
 | `prob_bins.json` | version, model, month, equal-count score band (10 for all months, 5 for one month) |
-| `e1_policies.json` | E1 policy: B1c, C*, D* (registered) and B0, Olist (references) |
+| `e1_policies.json` | E1 policy: B1c, C*, D* (registered) and B0, Olist (references); B0 at Olist's level (stage 7, cited in the text only) |
 | `e1_curves.json` | E1 post-hoc coverage curve point, coverage 0.80–0.995 (every 0.05-day shift for C* and D*; every point for the state rule) |
 | `e1_matched.json` | E1 post-hoc matched-coverage row |
 | `e1_rounding.json` | E1 rounding comparison, round-up and round-down only |

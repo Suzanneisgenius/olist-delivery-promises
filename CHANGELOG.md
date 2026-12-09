@@ -2,6 +2,14 @@
 
 Versions before 0.6.0 are described in `docs/manager_handoff.md` and `docs/REPRODUCIBILITY.md`.
 
+## E2c: the late:spare cost ratio from review scores — 2026-12-09 (exploratory; no E1 file changed)
+- New `e2c/cost_ratio.py` with unit tests in `e2c/tests/`, results in `outputs/e2c/`, write-up in
+  `docs/E2C_COST_RATIO.md`. It rebuilds the stage-7 population with the project's code, checks it order for order
+  against `outputs/stage7/orders/evaluation_promises.csv`, prices waiting and lateness from review scores, and finds
+  the state rule's cheapest coverage level: 92.25% on orders before April 2018 (12:1; 95% range 9.8:1 to 15:1) and
+  90.0% on the 2018 test orders.
+- README: an E2c paragraph under the findings and a pointer under the next research questions.
+
 ## Repository check and reference fixes — 2026-11-29 (no result changed)
 - References to removed or moved files: the wording-corrections note no longer lists the reviewer brief as kept;
   `AGENT_REVIEW/PRIOR_REVIEWS.md` points to `documents/archive/v3/`; the README notes that the archived pipeline

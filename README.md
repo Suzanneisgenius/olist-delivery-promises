@@ -48,6 +48,12 @@ all delivered orders bought from January to August 2018 (52,777 orders), learnin
 1 January 2018. Its figures (21.3 days at 90.2% coverage, against Olist's 23.4 days at 92.3%) differ from E1's because
 the period, the cohort and the calibration differ.
 
+**Where the 9:1 comes from (E2c).** The 90% target means a late day costs as much as nine spare days. E2c measures
+that ratio from Olist's review scores. The cheapest coverage for the state rule implies about 12:1 (95% range 9.8:1
+to 15:1), and on the 2018 test orders the cheapest level is exactly 90%. Priced with the reviews, the state rule
+costs 2.7 days of waiting per order less than Olist's promise. Exploratory, run after E1:
+[`docs/E2C_COST_RATIO.md`](docs/E2C_COST_RATIO.md).
+
 ## Start here
 
 | File | What it is |
@@ -84,7 +90,8 @@ end-to-end rerun (`docs/REPRODUCE_E1.md`, `outputs/e1/recipeB_acceptance/`).
   fixes: `docs/E1_FINAL_FIXES_2026-10-21.md`. Wording corrections after sealing:
   `docs/E1_WORDING_CORRECTIONS_2026-10-27.md`. Earlier review rounds: `AGENT_REVIEW/PRIOR_REVIEWS.md`.
 - **Next research questions.** Test a new evaluation period and a cohort selected independently of Olist's estimated
-  date. E2a (`docs/E2A_PROTOCOL_DRAFT.md`) and E2b (`docs/E2B_PROTOCOL_DRAFT.md`) remain unregistered, unrun drafts.
+  date. E2a (`docs/E2A_PROTOCOL_DRAFT.md`) and E2b (`docs/E2B_PROTOCOL_DRAFT.md`) remain unregistered, unrun drafts;
+  E2c (`docs/E2C_COST_RATIO.md`), the cost-ratio measurement, has been run.
 - **Archive.** Earlier report versions: `documents/archive/`. The pipeline README for stages 1–7 (v0.6.3,
   byte-identical to the copy listed in `release/MANIFEST.sha256`): `docs/archive/README_pipeline_v0.6.3.md`; its
   links to the stage handoff notes point to files removed on 2026-10-31.

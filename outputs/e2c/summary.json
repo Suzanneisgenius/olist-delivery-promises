@@ -1,0 +1,63 @@
+{
+  "population_orders": 83063,
+  "orders_with_a_review": 82490,
+  "late_orders": 5940,
+  "late_orders_reviewed_only_before_delivery": 4180,
+  "train_orders": 42722,
+  "evaluation_orders": 19950,
+  "checks": {
+    "evaluation orders identical to stage 7": true,
+    "waiting days identical to stage 7": true,
+    "Olist promise identical to stage 7": true,
+    "state rule at 0.90 identical to stage 7": true,
+    "state rule at 0.95 identical to stage 7": true,
+    "state rule at olist_matched identical to stage 7": true
+  },
+  "c_stars_per_waiting_day": 0.0159755696786852,
+  "c_95": [
+    0.013821111828652147,
+    0.018466183245661637
+  ],
+  "spare_day_stars": 0.00419939800831258,
+  "spare_95": [
+    0.002827486397823551,
+    0.005723725486597039
+  ],
+  "L_stars_by_days_late": {
+    "0": 0.0,
+    "1": 0.3776,
+    "2": 0.8479,
+    "3": 1.3701,
+    "4": 1.5214,
+    "5": 1.7544,
+    "6": 2.1154,
+    "7": 2.1154,
+    "8": 2.2195,
+    "9": 2.2195,
+    "10": 2.2859,
+    "11": 2.2859,
+    "12": 2.2859,
+    "13": 2.2859,
+    "14": 2.2859,
+    "15": 2.2859
+  },
+  "first_late_day_vs_waiting_day": 23.6355525182571,
+  "first_late_day_ratio_95": [
+    15.740748812803988,
+    33.019036295966416
+  ],
+  "cheapest_level_train": 0.9225,
+  "cheapest_level_train_95": [
+    0.9075,
+    0.9375
+  ],
+  "implied_ratio_train": 11.90322580645161,
+  "implied_ratio_train_95": [
+    9.810810810810807,
+    15.0
+  ],
+  "cheapest_level_eval": 0.9,
+  "implied_ratio_eval": 9.000000000000002,
+  "olist_level_cal_a": 0.9126,
+  "olist_implied_ratio_cal_a": 10.441647597254
+}

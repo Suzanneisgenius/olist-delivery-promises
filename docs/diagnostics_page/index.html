@@ -10,7 +10,7 @@
 <meta property="og:title" content="Olist delivery diagnostics">
 <meta property="og:description" content="Risk ranking, probability reliability and promised delivery dates on Olist orders, April to July 2018, from saved model outputs, with the mathematics behind the promises worked through on small examples.">
 <meta property="og:url" content="https://suzanneisgenius.github.io/olist-delivery-promises/">
-<meta property="og:image" content="https://raw.githubusercontent.com/Suzanneisgenius/olist-delivery-promises/main/documents/current/fig_days_vs_coverage_E.png">
+<meta property="og:image" content="https://suzanneisgenius.github.io/reports/olist/fig_days_vs_coverage_E.png">
 <meta property="og:image:alt" content="Mean promised days against coverage for the frozen policies and the post-hoc curves, April to July 2018">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
@@ -441,9 +441,8 @@ a:hover{text-decoration-thickness:2px}
         loss the best single summary of delivery times is the mean; under an asymmetric linear loss it is a quantile.</p>
       <p>I work through standard quantile and conformal results, then apply them to the project's calibration and rounding rules.
         The interactive examples use illustrative data; Table 4 reports Olist results. The
-        <a href="https://github.com/Suzanneisgenius/olist-delivery-promises/blob/main/documents/current/E1_math_note_en.pdf">mathematical note</a> proves the main results of steps 1–3 (its Propositions 1–3 and Section 3); the results in
-        "Going further" and the Beta supplement are cited from the papers listed at the end. The
-        <a href="https://github.com/Suzanneisgenius/olist-delivery-promises/blob/main/notebooks/e1_by_hand.ipynb">notebook</a> works the examples by hand.</p>
+        <a href="https://suzanneisgenius.github.io/reports/olist/E1_math_note_en.pdf">mathematical note</a> proves the main results of steps 1–3 (its Propositions 1–3 and Section 3); the results in
+        "Going further" and the Beta supplement are cited from the papers listed at the end.</p>
     </div>
     <ol class="od-mtoc" aria-label="Steps">
       <li><a href="#m1"><span>1</span><span>Why a delivery promise is a quantile</span></a></li>
@@ -644,7 +643,7 @@ a:hover{text-decoration-thickness:2px}
             I treat the over-coverage as a signal to explain, not as evidence that the models worked; the registered
             analysis does not separate these sources.</p>
           <p>Post hoc, the three terms can be read from the
-            <a href="https://github.com/Suzanneisgenius/olist-delivery-promises/blob/main/outputs/e1/posthoc_m4/rounding_rules.csv">saved rounding comparison</a>, in percentage points, each term rounded on its own.
+            <a href="https://suzanneisgenius.github.io/reports/olist/rounding_rules.csv">saved rounding comparison</a>, in percentage points, each term rounded on its own.
             Linear (C*): 0.01, 5.50 and 0.66, total 6.18. HGB (D*): 0.01, 6.65 and 0.44, total 7.10. For comparison, the
             calibrated state rule B1c, whose bound is a whole number for every order: 0.30, 6.19 and 0, total 6.49. In
             all three the second term carries most of the gap. These readings are not registered results.</p>
@@ -808,17 +807,16 @@ a:hover{text-decoration-thickness:2px}
       <p>I designed this study, wrote the preregistration, and implemented the scoring code, tests and simulations.
         I led each revision and decided how review findings changed the code, the comparison and the conclusions.</p>
       <p>I also led the dashboard and verification workflow. Claude assisted with selected code refinements and initial
-        drafts of supporting documentation. <a href="https://github.com/Suzanneisgenius/olist-delivery-promises/blob/main/AUTHORSHIP.md">Full contribution statement</a>.</p>
+        drafts of supporting documentation. <a href="https://suzanneisgenius.github.io/reports/olist/authorship.txt">Full contribution statement</a>.</p>
     </div>
   </section>
 
   <footer class="od-foot">
-    <p>The figures and tables in views 01 to 03 are aggregates of saved files in the
-      <a href="https://github.com/Suzanneisgenius/olist-delivery-promises">olist-delivery-promises</a> repository; no order-level rows are shown. E1's sealed evaluation remains unchanged.
-      <a href="https://github.com/Suzanneisgenius/olist-delivery-promises/tree/main/docs/diagnostics_page">aggregate.py</a>
+    <p>The figures and tables in views 01 to 03 aggregate saved project files. The page shows no order-level rows. E1's sealed evaluation remains unchanged.
+      <code>aggregate.py</code>
       builds the seven data files below from the repository and checks them against the saved stage-3 and stage-5 metrics.
       Wording corrections to the E1 reports, audit notes and the corrections made to this page before publication:
-      <a href="https://github.com/Suzanneisgenius/olist-delivery-promises/blob/main/docs/E1_WORDING_CORRECTIONS_2026-10-27.md">E1_WORDING_CORRECTIONS_2026-10-27.md</a>.</p>
+      <a href="https://suzanneisgenius.github.io/reports/olist/E1_wording_corrections.txt">Read the wording corrections and audit notes</a>.</p>
     <p>Independent public-data study, unaffiliated with Olist.</p>
     <details>
       <summary>Sources</summary>

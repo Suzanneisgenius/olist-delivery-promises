@@ -1,0 +1,54 @@
+{
+  "orders": 19950,
+  "prices_from": "outputs/e2c/summary.json",
+  "cheapest_registered_policy": "Retained state rule",
+  "registered": {
+    "Retained state rule": {
+      "mean_promised_days": 20.3052,
+      "on_time": 0.9395,
+      "cost_days": 26.2913,
+      "cost_vs_retained": 0.0,
+      "cost_vs_retained_lo95": 0.0,
+      "cost_vs_retained_hi95": 0.0,
+      "large_states_below_90": 1
+    },
+    "State rule, calibrated": {
+      "mean_promised_days": 23.9928,
+      "on_time": 0.9649,
+      "cost_days": 27.6254,
+      "cost_vs_retained": 1.3341,
+      "cost_vs_retained_lo95": 1.1488,
+      "cost_vs_retained_hi95": 1.5189,
+      "large_states_below_90": 0
+    },
+    "Linear quantile regression": {
+      "mean_promised_days": 22.4535,
+      "on_time": 0.9618,
+      "cost_days": 26.4704,
+      "cost_vs_retained": 0.1791,
+      "cost_vs_retained_lo95": -0.0321,
+      "cost_vs_retained_hi95": 0.3871,
+      "large_states_below_90": 0
+    },
+    "Gradient boosting (HGB)": {
+      "mean_promised_days": 23.671,
+      "on_time": 0.971,
+      "cost_days": 26.6991,
+      "cost_vs_retained": 0.4078,
+      "cost_vs_retained_lo95": 0.1761,
+      "cost_vs_retained_hi95": 0.6218,
+      "large_states_below_90": 0
+    },
+    "Olist's promise": {
+      "mean_promised_days": 24.4404,
+      "on_time": 0.9574,
+      "cost_days": 28.986,
+      "cost_vs_retained": 2.6947,
+      "cost_vs_retained_lo95": 2.4464,
+      "cost_vs_retained_hi95": 2.9524,
+      "large_states_below_90": 2
+    }
+  },
+  "cheapest_overall": "HGB, before calibration",
+  "note": "post hoc; 95% ranges from paired bootstrap over orders with part-1 prices fixed"
+}

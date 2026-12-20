@@ -1,0 +1,81 @@
+policy,state,orders,on_time
+Retained state rule,SP,9453,0.9541944356289008
+Retained state rule,MG,2263,0.9297392841361025
+Retained state rule,RJ,2162,0.9421831637372803
+Retained state rule,PR,1020,0.9470588235294117
+Retained state rule,RS,954,0.9570230607966457
+Retained state rule,SC,683,0.9663250366032211
+Retained state rule,BA,638,0.8824451410658307
+Retained state rule,DF,448,0.96875
+Retained state rule,ES,397,0.9118387909319899
+Retained state rule,GO,371,0.954177897574124
+"State rule, calibrated",SP,9453,0.9826510102612928
+"State rule, calibrated",MG,2263,0.9703932832523199
+"State rule, calibrated",RJ,2162,0.9421831637372803
+"State rule, calibrated",PR,1020,0.9696078431372549
+"State rule, calibrated",RS,954,0.9643605870020965
+"State rule, calibrated",SC,683,0.9780380673499268
+"State rule, calibrated",BA,638,0.9373040752351097
+"State rule, calibrated",DF,448,0.9799107142857143
+"State rule, calibrated",ES,397,0.9345088161209067
+"State rule, calibrated",GO,371,0.9811320754716981
+Linear quantile regression,SP,9453,0.9804294932825558
+Linear quantile regression,MG,2263,0.9580203269995581
+Linear quantile regression,RJ,2162,0.9213691026827012
+Linear quantile regression,PR,1020,0.9696078431372549
+Linear quantile regression,RS,954,0.9591194968553459
+Linear quantile regression,SC,683,0.9751098096632503
+Linear quantile regression,BA,638,0.9231974921630094
+Linear quantile regression,DF,448,0.9754464285714286
+Linear quantile regression,ES,397,0.9118387909319899
+Linear quantile regression,GO,371,0.9622641509433962
+Gradient boosting (HGB),SP,9453,0.9846609541944357
+Gradient boosting (HGB),MG,2263,0.9726027397260274
+Gradient boosting (HGB),RJ,2162,0.940795559666975
+Gradient boosting (HGB),PR,1020,0.9764705882352941
+Gradient boosting (HGB),RS,954,0.9706498951781971
+Gradient boosting (HGB),SC,683,0.9809663250366032
+Gradient boosting (HGB),BA,638,0.9498432601880877
+Gradient boosting (HGB),DF,448,0.984375
+Gradient boosting (HGB),ES,397,0.9319899244332494
+Gradient boosting (HGB),GO,371,0.9811320754716981
+Olist's promise,SP,9453,0.975669099756691
+Olist's promise,MG,2263,0.9606716747680071
+Olist's promise,RJ,2162,0.9514338575393154
+Olist's promise,PR,1020,0.9715686274509804
+Olist's promise,RS,954,0.9727463312368972
+Olist's promise,SC,683,0.9736456808199122
+Olist's promise,BA,638,0.8463949843260188
+Olist's promise,DF,448,0.9620535714285714
+Olist's promise,ES,397,0.8765743073047859
+Olist's promise,GO,371,0.9595687331536388
+"State rule, before calibration",SP,9453,0.9440389294403893
+"State rule, before calibration",MG,2263,0.8935041979673001
+"State rule, before calibration",RJ,2162,0.8654024051803886
+"State rule, before calibration",PR,1020,0.8950980392156863
+"State rule, before calibration",RS,954,0.9119496855345912
+"State rule, before calibration",SC,683,0.9531478770131772
+"State rule, before calibration",BA,638,0.8573667711598746
+"State rule, before calibration",DF,448,0.9441964285714286
+"State rule, before calibration",ES,397,0.8312342569269522
+"State rule, before calibration",GO,371,0.9245283018867925
+"Linear, before calibration",SP,9453,0.9229874114037872
+"Linear, before calibration",MG,2263,0.8563853292090146
+"Linear, before calibration",RJ,2162,0.8006475485661425
+"Linear, before calibration",PR,1020,0.8696078431372549
+"Linear, before calibration",RS,954,0.8647798742138365
+"Linear, before calibration",SC,683,0.9282576866764275
+"Linear, before calibration",BA,638,0.799373040752351
+"Linear, before calibration",DF,448,0.9151785714285714
+"Linear, before calibration",ES,397,0.7984886649874056
+"Linear, before calibration",GO,371,0.862533692722372
+"HGB, before calibration",SP,9453,0.9428752776896223
+"HGB, before calibration",MG,2263,0.8974812196199735
+"HGB, before calibration",RJ,2162,0.849213691026827
+"HGB, before calibration",PR,1020,0.9
+"HGB, before calibration",RS,954,0.9129979035639413
+"HGB, before calibration",SC,683,0.9487554904831625
+"HGB, before calibration",BA,638,0.8557993730407524
+"HGB, before calibration",DF,448,0.9397321428571429
+"HGB, before calibration",ES,397,0.818639798488665
+"HGB, before calibration",GO,371,0.9272237196765498

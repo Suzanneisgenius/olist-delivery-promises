@@ -5,7 +5,8 @@ E1 aims every promise at 90% coverage. Under the simplified loss on the diagnost
 **Status and scope.**
 - Exploratory and not registered. Run on 2026-12-09, after E1's results were known.
 - E1 stays sealed. E2c reads the project's code, `outputs/qa/stage1_facts.json` and `outputs/stage7/orders/evaluation_promises.csv`, and writes only under `outputs/e2c/`.
-- Code: `e2c/cost_ratio.py`, with unit tests in `e2c/tests/`.
+- Part 2 was added on 2026-12-20. It reads only E1's saved per-order promises (`outputs/e1/score/e_promises_per_order.csv.gz`) and the part-1 prices.
+- Code: `e2c/cost_ratio.py` (part 1) and `e2c/e1_policies.py` (part 2), with unit tests in `e2c/tests/`.
 
 ![Stars by arrival against the promised date, and the state rule's cost by coverage level](../outputs/e2c/cost_ratio.png)
 
@@ -28,6 +29,37 @@ E1 aims every promise at 90% coverage. Under the simplified loss on the diagnost
    - 90% costs 0.33 days more than the cheapest.
 3. **The state rule beats Olist's promise.** On the 19,950 test orders, priced with the reviews, Olist's promise costs the equivalent of 29.0 days of waiting per order. The state rule at 90% costs 26.3, which is 2.7 days less. With a fixed ratio, the state rule tuned to that ratio is cheaper than Olist's promise at every ratio from 3:1 to 40:1.
 4. **Olist's promises follow no steady ratio.** Its quarterly on-time rate implies anything from 6.7:1 (2018 Q1) to 33:1 (2018 Q3, a partial quarter of 1,085 orders).
+
+## Part 2: E1's policies at the measured cost
+
+E1 chose between policies with a registered bar: a model replaces the state rule only if it promises at least one day
+less with no more than one point less coverage. Part 2 puts every E1 policy on the single cost scale from part 1, on
+the same 19,950 test orders. It applies two post hoc standards:
+- the average cost per order, in days of waiting;
+- a floor of 90% on time in each customer state with at least 300 test orders (10 states).
+
+The 95% ranges come from 2,000 paired bootstrap resamples of orders, with the part-1 prices held at their estimates.
+
+| Policy | Days | On time | Cost, days of waiting | Against the retained rule (95% range) | Large states below 90% |
+|---|---|---|---|---|---|
+| Retained state rule | 20.31 | 93.9% | 26.29 | — | 1 of 10 (BA 88.2%) |
+| Linear quantile regression | 22.45 | 96.2% | 26.47 | +0.18 (−0.03 to +0.39) | 0 |
+| Gradient boosting (HGB) | 23.67 | 97.1% | 26.70 | +0.41 (+0.18 to +0.62) | 0 |
+| State rule, calibrated | 23.99 | 96.5% | 27.63 | +1.33 (+1.15 to +1.52) | 0 |
+| Olist's promise | 24.44 | 95.7% | 28.99 | +2.70 (+2.45 to +2.95) | 2 of 10 (lowest BA 84.6%) |
+| *HGB before calibration (in E1's table, not a candidate)* | 17.21 | 91.1% | 25.58 | −0.72 (−0.96 to −0.47) | 4 of 10 (lowest ES 81.9%) |
+
+1. **The decision holds on the measured cost.** The retained state rule is the cheapest policy E1 registered. Linear
+   regression is within sampling noise of it. HGB, the calibrated state rule and Olist's promise each cost more, and
+   their ranges exclude zero.
+2. **The calibration shift, not the forecast, is what makes the models expensive.** Before E1's calibration shift, HGB costs 0.72
+   days of waiting per order less than the retained rule. That uncalibrated version runs 4 of the 10 large states below
+   90% on time (RJ 84.9%, ES 81.9%). An average-cost standard and a per-state floor pick different winners here, so a
+   future study should register both before scoring.
+3. **The ranking depends on the price of a promised day.** It holds at the estimated price and at twice that price.
+   At half the price, the policies that promise more days become cheaper than the retained rule: HGB by 2.55, linear
+   by 1.79 and the calibrated state rule by 1.02 days of waiting per order, while Olist's promise still costs 1.25
+   more. Full figures: `outputs/e2c/e1_policies_cost.csv`.
 
 ## Method
 
@@ -75,11 +107,15 @@ All under `outputs/e2c/`:
 | `olist_implied_ratio_by_quarter.csv` | The ratio Olist's on-time rate implies, by quarter |
 | `bootstrap_draws.csv` | The 200 bootstrap draws |
 | `cost_ratio.png` | The figure above |
+| `e1_policies_cost.csv` | Part 2: every E1 policy on the measured cost, both prices, the 9:1 pinball cost and the state floor |
+| `e1_policies_by_state.csv` | Part 2: on-time share by policy and large state |
+| `e1_policies_summary.json` | Part 2: headline figures |
 
 Rerun from the repository root, with the nine Kaggle CSVs in `data/raw/`. The rerun takes about 15 seconds; matplotlib is needed only for the figure.
 
 ```bash
 python e2c/cost_ratio.py
+python e2c/e1_policies.py    # part 2; needs no raw data
 ```
 
 Run the unit tests:

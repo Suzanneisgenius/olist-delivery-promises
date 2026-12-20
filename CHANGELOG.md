@@ -2,6 +2,13 @@
 
 Versions before 0.6.0 are described in `docs/manager_handoff.md` and `docs/REPRODUCIBILITY.md`.
 
+## E2c part 2: E1's policies at the measured cost — 2026-12-20 (exploratory; no E1 file changed)
+- New `e2c/e1_policies.py` with tests. It scores every E1 policy from `outputs/e1/score/e_promises_per_order.csv.gz`
+  with the part-1 prices, using paired bootstrap ranges and a 90% floor per large state. The retained state rule is the
+  cheapest registered policy. Linear is +0.18 days of waiting per order (95% −0.03 to +0.39) and HGB +0.41. HGB before
+  calibration is −0.72 but leaves 4 of 10 large states below 90% on time.
+- `docs/E2C_COST_RATIO.md` gains a part-2 section. The README E2c paragraph gains one sentence.
+
 ## E2c: the late:spare cost ratio from review scores — 2026-12-09 (exploratory; no E1 file changed)
 - New `e2c/cost_ratio.py` with unit tests in `e2c/tests/`, results in `outputs/e2c/`, write-up in
   `docs/E2C_COST_RATIO.md`. It rebuilds the stage-7 population with the project's code, checks it order for order

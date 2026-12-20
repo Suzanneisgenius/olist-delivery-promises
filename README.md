@@ -51,8 +51,9 @@ the period, the cohort and the calibration differ.
 **Where the 9:1 comes from (E2c).** The 90% target means a late day costs as much as nine spare days. E2c measures
 that ratio from Olist's review scores. The cheapest coverage for the state rule implies about 12:1 (95% range 9.8:1
 to 15:1), and on the 2018 test orders the cheapest level is exactly 90%. Priced with the reviews, the state rule
-costs 2.7 days of waiting per order less than Olist's promise. Exploratory, run after E1:
-[`docs/E2C_COST_RATIO.md`](docs/E2C_COST_RATIO.md).
+costs 2.7 days of waiting per order less than Olist's promise. On the same cost, the retained state rule is the
+cheapest policy E1 registered. HGB before E1's calibration shift costs less on average but leaves 4 of the 10 large
+states below 90% on time. Exploratory, run after E1: [`docs/E2C_COST_RATIO.md`](docs/E2C_COST_RATIO.md).
 
 ## Start here
 

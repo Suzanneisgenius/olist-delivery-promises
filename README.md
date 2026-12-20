@@ -55,6 +55,12 @@ costs 2.7 days of waiting per order less than Olist's promise. On the same cost,
 cheapest policy E1 registered. HGB before E1's calibration shift costs less on average but leaves 4 of the 10 large
 states below 90% on time. Exploratory, run after E1: [`docs/E2C_COST_RATIO.md`](docs/E2C_COST_RATIO.md).
 
+**Why 90% promises cover 96–97% (E2d).** The calibration quarter, October–December 2017, included the holiday
+slowdown: November and December each needed an 8-day shift to reach 90%, against 1–2 days in April and May 2018. Of
+the +6.2 points of extra coverage on the test orders, 5.6 come from faster delivery within the same customer states and
+0.6 from the mix of states. In April and May, which the cohort rule on Olist's estimated date barely touches, coverage
+is already 95.5%. Exploratory, run after E1: [`docs/E2D_OVER_COVERAGE.md`](docs/E2D_OVER_COVERAGE.md).
+
 ## Start here
 
 | File | What it is |
@@ -92,7 +98,8 @@ end-to-end rerun (`docs/REPRODUCE_E1.md`, `outputs/e1/recipeB_acceptance/`).
   `docs/E1_WORDING_CORRECTIONS_2026-10-27.md`. Earlier review rounds: `AGENT_REVIEW/PRIOR_REVIEWS.md`.
 - **Next research questions.** Test a new evaluation period and a cohort selected independently of Olist's estimated
   date. E2a (`docs/E2A_PROTOCOL_DRAFT.md`) and E2b (`docs/E2B_PROTOCOL_DRAFT.md`) remain unregistered, unrun drafts;
-  E2c (`docs/E2C_COST_RATIO.md`), the cost-ratio measurement, has been run.
+  E2c (`docs/E2C_COST_RATIO.md`), the cost-ratio measurement, and E2d (`docs/E2D_OVER_COVERAGE.md`), the over-coverage
+  check, have been run.
 - **Archive.** Earlier report versions: `documents/archive/`. The pipeline README for stages 1–7 (v0.6.3,
   byte-identical to the copy listed in `release/MANIFEST.sha256`): `docs/archive/README_pipeline_v0.6.3.md`; its
   links to the stage handoff notes point to files removed on 2026-10-31.

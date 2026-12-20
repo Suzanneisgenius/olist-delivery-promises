@@ -1,0 +1,7 @@
+calibration_window,orders,shift_days,test_coverage,test_mean_days,april_may_coverage
+"Oct-Dec 2017, labels known on 2018-04-01 (E1)",17056,6.0000,0.9649,23.9928,0.9553
+"Oct-Dec 2017, all labels",17063,6.0000,0.9649,23.9928,0.9553
+Apr-Jun 2017 (same season one year earlier),8908,2.0000,0.9339,19.9928,0.9144
+Jul-Sep 2017,12049,0.0000,0.9075,17.9928,0.8799
+"Jan-Mar 2018, labels known on 2018-04-01",16577,5.0000,0.9592,22.9928,0.9480
+"Jan-Mar 2018, all labels",20384,10.0000,0.9802,27.9928,0.9756

@@ -2,6 +2,15 @@
 
 Versions before 0.6.0 are described in `docs/manager_handoff.md` and `docs/REPRODUCIBILITY.md`.
 
+## E2d: why 90% promises over-cover the test period — 2026-12-20 (exploratory; no E1 file changed)
+- New `e2d/over_coverage.py` with tests. It lays the frozen calibrated state rule over every purchase month. It splits
+  the coverage change from the calibration quarter to the test period into mix and within parts, with bootstrap
+  ranges. 5.6 of the +6.2 points are faster delivery within the same customer states, and the mix of states adds 0.6.
+  The calibration quarter included the November–December 2017 slowdown. April–May 2018, barely touched by the cohort
+  rule, already reaches 95.5%.
+- New `docs/E2D_OVER_COVERAGE.md` and `outputs/e2d/`. The README gains one paragraph, and its next-questions line now
+  names E2d.
+
 ## E2c part 2: E1's policies at the measured cost — 2026-12-20 (exploratory; no E1 file changed)
 - New `e2c/e1_policies.py` with tests. It scores every E1 policy from `outputs/e1/score/e_promises_per_order.csv.gz`
   with the part-1 prices, using paired bootstrap ranges and a 90% floor per large state. The retained state rule is the

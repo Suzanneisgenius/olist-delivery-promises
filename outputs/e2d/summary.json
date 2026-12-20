@@ -1,0 +1,89 @@
+{
+  "note": "exploratory, post hoc; reads E1's saved promises; no E1 file changed",
+  "checks": {
+    "evaluation orders identical to stage 7": true,
+    "waiting days identical to stage 7": true,
+    "Olist promise identical to stage 7": true,
+    "state rule at 0.90 identical to stage 7": true,
+    "state rule at 0.95 identical to stage 7": true,
+    "state rule at olist_matched identical to stage 7": true,
+    "test orders identical to E1": true,
+    "waiting days identical to E1": true,
+    "B1c promises identical to E1": true,
+    "B1c = B1 prediction + E1 shift": true,
+    "calibration rows: 17,056 as in E1": true,
+    "E1 formula on calibration rows gives 6 days": true
+  },
+  "coverage_B1c": {
+    "calibration_quarter": 0.9029666979362101,
+    "test": 0.9648621553884712,
+    "april_may": 0.9553383458646617
+  },
+  "split_to_test_by_state": {
+    "total": 0.061895457452261105,
+    "mix": 0.006295133979070084,
+    "mix_lo": 0.005168533901120836,
+    "mix_hi": 0.007428355870874111,
+    "within": 0.05560032347319095,
+    "within_lo": 0.05063049689476187,
+    "within_hi": 0.06056658724727016
+  },
+  "split_to_test_by_state_x_seller_state": {
+    "total": 0.061895457452261105,
+    "mix": 0.0075999519692846115,
+    "mix_lo": 0.006225189175852861,
+    "mix_hi": 0.008835839162200617,
+    "within": 0.05555299396854668,
+    "within_lo": 0.050560015058333865,
+    "within_hi": 0.06050858203507147,
+    "outside": -0.0012574884855701893
+  },
+  "split_to_april_may_by_state_x_seller_state": {
+    "total": 0.052371647928451615,
+    "mix": 0.005637708148177514,
+    "within": 0.04868550664338163,
+    "outside": -0.0019515668631075317
+  },
+  "median_wait": {
+    "calibration_quarter": 12.0,
+    "test": 8.0
+  },
+  "p90_wait": {
+    "calibration_quarter": 26.0,
+    "test": 20.0
+  },
+  "recalibration": {
+    "Oct-Dec 2017, labels known on 2018-04-01 (E1)": {
+      "shift_days": 6.0,
+      "test_coverage": 0.9648621553884712,
+      "test_mean_days": 23.992781954887217
+    },
+    "Oct-Dec 2017, all labels": {
+      "shift_days": 6.0,
+      "test_coverage": 0.9648621553884712,
+      "test_mean_days": 23.992781954887217
+    },
+    "Apr-Jun 2017 (same season one year earlier)": {
+      "shift_days": 2.0,
+      "test_coverage": 0.9338847117794487,
+      "test_mean_days": 19.992781954887217
+    },
+    "Jul-Sep 2017": {
+      "shift_days": 0.0,
+      "test_coverage": 0.9075187969924812,
+      "test_mean_days": 17.992781954887217
+    },
+    "Jan-Mar 2018, labels known on 2018-04-01": {
+      "shift_days": 5.0,
+      "test_coverage": 0.9591979949874687,
+      "test_mean_days": 22.992781954887217
+    },
+    "Jan-Mar 2018, all labels": {
+      "shift_days": 10.0,
+      "test_coverage": 0.9801503759398497,
+      "test_mean_days": 27.992781954887217
+    }
+  },
+  "n_boot": 1000,
+  "seed": 0
+}

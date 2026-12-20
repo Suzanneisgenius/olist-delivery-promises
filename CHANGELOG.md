@@ -8,6 +8,7 @@ Versions before 0.6.0 are described in `docs/manager_handoff.md` and `docs/REPRO
   cheapest registered policy. Linear is +0.18 days of waiting per order (95% −0.03 to +0.39) and HGB +0.41. HGB before
   calibration is −0.72 but leaves 4 of 10 large states below 90% on time.
 - `docs/E2C_COST_RATIO.md` gains a part-2 section. The README E2c paragraph gains one sentence.
+- Diagnostics page, view 04: one sentence after the 9:1 paragraph gives the ratio measured from review scores.
 
 ## E2c: the late:spare cost ratio from review scores — 2026-12-09 (exploratory; no E1 file changed)
 - New `e2c/cost_ratio.py` with unit tests in `e2c/tests/`, results in `outputs/e2c/`, write-up in
